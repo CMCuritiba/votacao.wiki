@@ -28,7 +28,7 @@ Resultados:
 - Prioridade 4:
     _Issue_ #104:
 
-    Teste de mudanças no leiaute do PAINEL DE VOTAÇÃo. 
+    Teste de mudanças no leiaute do PAINEL DE VOTAÇÃO. 
 
     - Retirar Topo "Painel de Votação";
 
