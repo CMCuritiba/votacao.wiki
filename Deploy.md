@@ -79,3 +79,4 @@ python manage.py migrate --settings=config.settings.production
 python manage.py crontab add --settings=config.settings.production
 ```
 
+**Sequência e comandos retirados do arquivo de deploy Fabric em** : https://github.com/CMCuritiba/votacao/blob/master/fabfile.py
