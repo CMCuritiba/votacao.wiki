@@ -21,6 +21,7 @@ def production():
 ```
 
 # Instalação do Zero (máquinas novas)
+Trocar staging por production de acordo com o ambiente.
 ```bash
 fab staging bootstrap
 fab staging git_update
