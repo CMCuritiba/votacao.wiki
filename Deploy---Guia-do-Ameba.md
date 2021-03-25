@@ -24,4 +24,15 @@ def production():
 ```bash
 fab staging bootstrap
 fab staging git_update
+fab staging manage_makemigrations
+fab staging manage_migrate
+fab staging manage_bower
+fab staging manage_collectstatic
+fab staging update_autenticacao
+fab staging update_consumer
+fab staging update_psycopg2
+fab staging atualiza
+fab staging cria_links
+fab staging atualiza_cron
+fab staging restart_nginx_supervisor
 ```
