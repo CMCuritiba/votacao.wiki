@@ -37,3 +37,16 @@ fab staging cria_links
 fab staging atualiza_cron
 fab staging restart_nginx_supervisor
 ```
+
+# Atualização do sistema
+Trocar staging por production de acordo com o ambiente.
+```bash
+fab staging git_update
+fab staging manage_makemigrations
+fab staging manage_migrate
+fab staging manage_bower
+fab staging manage_collectstatic
+fab staging update_autenticacao
+fab staging update_consumer
+fab staging restart_nginx_supervisor
+```
